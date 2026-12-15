@@ -29,7 +29,7 @@ melhoria contínua dos processos.
 |---|---|---|
 | Salux Technology | Field Service | Jul/2024 – Atual |
 | Lojas Bandeira | Estágio de Suporte Técnico | Fev/2024 – Jun/2024 |
-| PRO.TI – Inteligência e Tecnologia | Analista de Suporte Técnico | Mar/2021 – Set/2023 |
+| PRO.TI - Inteligência e Tecnologia | Analista de Suporte Técnico | Mar/2021 – Set/2023 |
 
 ### Competências profissionais
 
@@ -121,4 +121,4 @@ no registro de históricos de alergias de pacientes.
 
 ---
 
-<sub>Tecnologia da Informação · Sistemas de Informação · Brasil</sub>
+<sub>Tocantins, Brasil</sub>
