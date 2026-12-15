@@ -11,9 +11,7 @@ corporativos.
 Técnica em Informática e graduanda em Bacharelado em Sistemas
 de Informação pelo Instituto Federal do Tocantins (IFTO).
 
-Atualmente, atuo como Field Service na área de informática
-em saúde, prestando suporte às operações e aos sistemas de
-gestão hospitalar.
+Atualmente, atuo como Field Service na Salux Technology, na área de informática em saúde, prestando suporte às operações de TI e à sustentação do sistema de gestão hospitalar.
 
 Tenho interesse em soluções tecnológicas voltadas à eficiência
 operacional, à qualidade dos serviços e à melhoria contínua
